@@ -1,0 +1,31 @@
+body {
+  background-color: #111;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+}
+
+.neon-header {
+  background: linear-gradient(to right, #ff0080, #ff8c00);
+  color: #fff;
+  text-shadow: 2px 2px 4px #000, 0 0 10px #fff, 0 0 20px #ff0080;
+}
+
+h1,
+h2 {
+  text-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+}
+
+.pixel-img {
+  border: 4px dashed #ff00ff;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #222;
+  box-shadow: 0 0 15px #0ff;
+}
+
+.neon-footer {
+  background-color: #ff0080;
+  color: white;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px #000;
+}
